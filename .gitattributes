@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.mp3 binary
+*.png binary
+*.ico binary
+*.mp4 binary
+*.gif binary
+*.xmind binary
